@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MATEUS MARESIA — Produtor Audiovisual &amp; Fotógrafo</title>
+  <meta name="description" content="Mateus Maresia — arte, imagem e som. Produção audiovisual, fotografia e color grading: surf, kitesurf, filmes autorais, moda e marcas.">
+  <meta name="theme-color" content="#0a0a0a">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MATEUS MARESIA — Produtor Audiovisual & Fotógrafo">
+  <meta property="og:description" content="Não estou tentando registrar o mundo. Estou tentando ver diferente.">
+  <meta property="og:image" content="https://tarikponciano.github.io/mateus-maresia/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Share+Tech+Mono&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero-1.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="loading">
+
+  <!-- símbolo (onda) reutilizado no loader e no header -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="wave" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 36c5 0 8-6 11-12 3.5-7 9-11 16-10 7 1 9.5 9 4.5 12.5-3.6 2.5-8 .3-7.2-3.8"/>
+        <path d="M6 42h36"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- LOADER -->
+  <button id="loader" type="button" aria-label="Entrar no site">
+    <svg class="loader-logo" aria-hidden="true"><use href="#wave"/></svg>
+    <span class="loader-enter">[ CLIQUE PARA ENTRAR ]</span>
+  </button>
+
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="spotlight" id="spotlight"></div>
+  <div class="scroll-line" id="scrollLine"></div>
+  <div class="video-flash" id="videoFlash"></div>
+
+  <!-- HEADER -->
+  <header>
+    <a href="#top" class="logo-wrap" aria-label="Mateus Maresia — início">
+      <svg class="logo-img" aria-hidden="true"><use href="#wave"/></svg>
+    </a>
+    <span class="scroll-indicator" aria-hidden="true">[ SCROLL <span id="scrollPct">0</span>% ]</span>
+    <button class="menu-btn" id="menuBtn" aria-controls="overlay" aria-expanded="false">[ MENU ]</button>
+  </header>
+
+  <!-- MENU -->
+  <nav class="overlay" id="overlay" aria-label="Menu principal">
+    <button class="overlay-close" id="overlayClose">[ FECHAR ]</button>
+    <ul class="overlay-nav">
+      <li><a href="#highlights"><span>01</span>Trabalhos</a></li>
+      <li><a href="#portfolio"><span>02</span>Portfólio</a></li>
+      <li><a href="#postcards"><span>03</span>Fotografia</a></li>
+      <li><a href="#about"><span>04</span>Sobre</a></li>
+      <li><a href="#services"><span>05</span>Serviços</a></li>
+      <li><a href="#contact"><span>06</span>Contato</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-slides" id="heroSlides" aria-hidden="true"></div>
+      <canvas id="particles-canvas" aria-hidden="true"></canvas>
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow" id="typewriter" data-text="[ ARTE — IMAGEM E SOM ]"></p>
+        <h1 class="hero-title" data-text="MATEUS&#10;MARESIA">MATEUS<br>MARESIA</h1>
+        <p class="hero-sub">Não estou tentando registrar o mundo.<br>Estou tentando ver diferente.</p>
+      </div>
+      <span class="hero-scroll" aria-hidden="true">ROLE ↓</span>
+    </section>
+
+    <!-- PROJETOS & COLABORAÇÕES -->
+    <div class="marquee-wrap" aria-label="Projetos e colaborações">
+      <p class="marquee-head">[ PROJETOS &amp; COLABORAÇÕES ]</p>
+      <div class="marquee-track" id="brandTrack">
+        <span class="marquee-item">Maresia</span><span class="marquee-sep"></span>
+        <span class="marquee-item">Kumon</span><span class="marquee-sep"></span>
+        <span class="marquee-item">Surf Brasil Pro</span><span class="marquee-sep"></span>
+        <span class="marquee-item">Layback Kite Fest</span><span class="marquee-sep"></span>
+        <span class="marquee-item">Centelha Prod</span><span class="marquee-sep"></span>
+        <span class="marquee-item">Fica Denim</span><span class="marquee-sep"></span>
+        <span class="marquee-item">MKOF</span><span class="marquee-sep"></span>
+        <span class="marquee-item">Pranchas FV</span><span class="marquee-sep"></span>
+        <span class="marquee-item">Tinta na Prancha</span><span class="marquee-sep"></span>
+      </div>
+    </div>
+
+    <!-- HIGHLIGHTS -->
+    <section id="highlights" aria-label="Trabalhos em destaque">
+
+      <article class="highlight" data-ig="p/DVhBtTWkt-o" data-title="Surf Brasil Pro 2026">
+        <div class="highlight-bg" style="background-image:url('assets/img/hl-surfbrasilpro.jpg');background-position:center 38%"></div>
+        <div class="highlight-overlay"></div>
+        <div class="hl-shape"></div>
+        <div class="highlight-content">
+          <p class="highlight-label reveal">[ HIGHLIGHT — 01 ]</p>
+          <h2 class="highlight-name reveal reveal-d1">Surf Brasil<br>Pro 2026</h2>
+          <p class="highlight-category reveal reveal-d2">// ESPORTES — FOTO &amp; VÍDEO PARA MARESIA · TAÍBA, CE</p>
+          <button class="play-btn reveal reveal-d3" type="button">[ ▶ ASSISTIR ]</button>
+        </div>
+      </article>
+
+      <article class="highlight" data-ig="p/DQ_vs5GjU1g" data-title="Layback Kite Fest 2025">
+        <div class="highlight-bg" style="background-image:url('assets/img/hl-layback.jpg');background-position:center 45%"></div>
+        <div class="highlight-overlay"></div>
+        <div class="hl-shape"></div>
+        <div class="highlight-content">
+          <p class="highlight-label reveal">[ HIGHLIGHT — 02 ]</p>
+          <h2 class="highlight-name reveal reveal-d1">Layback<br>Kite Fest 2025</h2>
+          <p class="highlight-category reveal reveal-d2">// KITESURF — CENTELHA PROD</p>
+          <button class="play-btn reveal reveal-d3" type="button">[ ▶ ASSISTIR ]</button>
+        </div>
+      </article>
+
+      <article class="highlight poster" data-ig="reel/Df22_fgyYTS" data-title="Ocean Shape — filme autoral">
+        <div class="highlight-bg" style="background-image:url('assets/img/hl-oceanshape.jpg')"></div>
+        <div class="highlight-overlay"></div>
+        <div class="hl-shape"></div>
+        <figure class="highlight-poster"><img src="assets/img/hl-oceanshape.jpg" alt="Oficina de pranchas — frame de Ocean Shape" loading="lazy"></figure>
+        <div class="highlight-content">
+          <p class="highlight-label reveal">[ HIGHLIGHT — 03 ]</p>
+          <h2 class="highlight-name reveal reveal-d1">Ocean<br>Shape</h2>
+          <p class="highlight-category reveal reveal-d2">// FILME AUTORAL 4:3 — PRANCHAS FV &amp; TINTA NA PRANCHA</p>
+          <button class="play-btn reveal reveal-d3" type="button">[ ▶ ASSISTIR ]</button>
+        </div>
+      </article>
+
+      <article class="highlight" data-ig="p/DPKT3p0kmD0" data-title="Kumon — entrega internacional">
+        <div class="highlight-bg" style="background-image:url('assets/img/hl-kumon.jpg');background-position:center 30%"></div>
+        <div class="highlight-overlay"></div>
+        <div class="hl-shape"></div>
+        <div class="highlight-content">
+          <p class="highlight-label reveal">[ HIGHLIGHT — 04 ]</p>
+          <h2 class="highlight-name reveal reveal-d1">Kumon<br>Internacional</h2>
+          <p class="highlight-category reveal reveal-d2">// CORPORATIVO — MX · AR · BR · JP</p>
+          <button class="play-btn reveal reveal-d3" type="button">[ ▶ ASSISTIR ]</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- PORTFÓLIO 3D -->
+    <section id="portfolio" class="spiral-section" aria-label="Portfólio">
+      <div class="spiral-track" id="spiralTrack">
+        <div class="spiral-stage" id="spiralStage">
+          <div class="spiral-bg" id="spiralBgA"></div>
+          <div class="spiral-bg" id="spiralBgB"></div>
+          <div class="spiral-veil"></div>
+          <canvas class="spiral-canvas" id="spiralCanvas" aria-hidden="true"></canvas>
+          <h2 class="spiral-label">Portfólio</h2>
+          <button class="spiral-hit" id="spiralHit" type="button" aria-label="Assistir vídeo"><span class="sc-play"></span></button>
+          <div class="spiral-info">
+            <p class="spiral-cat" id="spiralCat"></p>
+            <h3 class="spiral-title" id="spiralTitle"></h3>
+          </div>
+          <div class="spiral-counter"><b id="spiralIdx">01</b> / <span id="spiralTotal">07</span></div>
+          <button class="spiral-arrow prev" id="spiralPrev" type="button" aria-label="Vídeo anterior">‹</button>
+          <button class="spiral-arrow next" id="spiralNext" type="button" aria-label="Próximo vídeo">›</button>
+          <p class="spiral-hint">ROLE PARA NAVEGAR ↓</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PALAVRAS-CHAVE -->
+    <div class="marquee-numbers" aria-hidden="true">
+      <div class="marquee-numbers-track" id="kwTrack">
+        <span class="num-big">Filme Autoral</span><span class="num-sep">/</span>
+        <span class="num-big outline">Surf</span><span class="num-sep">/</span>
+        <span class="num-big">Kitesurf</span><span class="num-sep">/</span>
+        <span class="num-big outline">Color Grading</span><span class="num-sep">/</span>
+        <span class="num-big">Fotografia</span><span class="num-sep">/</span>
+        <span class="num-big outline">Publicidade</span><span class="num-sep">/</span>
+        <span class="num-big">Viagem</span><span class="num-sep">/</span>
+      </div>
+    </div>
+
+    <!-- FOTOGRAFIA -->
+    <section class="postcards" id="postcards">
+      <div class="section-header">
+        <h2 class="section-title">Postcards</h2>
+        <span class="section-count">[ FOTOGRAFIA — 09 FRAMES ]</span>
+      </div>
+      <p class="postcards-intro reveal">Entre um trabalho e outro, a câmera continua ligada. Mar, dunas, estrada e gente — cartões-postais de onde a luz levou.</p>
+      <div class="pc-grid" id="pcGrid">
+        <figure class="pc-item reveal" tabindex="0"><img src="assets/img/pc-dunas.jpg" alt="Dunas douradas ao pôr do sol" loading="lazy" width="1201" height="1600"><figcaption>As vistas sobre as dunas</figcaption></figure>
+        <figure class="pc-item reveal reveal-d1" tabindex="0"><img src="assets/img/pc-kite-bw.jpg" alt="Silhueta de kitesurfista em preto e branco" loading="lazy" width="1066" height="710"><figcaption>Black and white portraits</figcaption></figure>
+        <figure class="pc-item reveal reveal-d2" tabindex="0"><img src="assets/img/pc-mar-camera.jpg" alt="Câmera dentro do mar azul-turquesa" loading="lazy" width="1200" height="1600"><figcaption>Easy blues</figcaption></figure>
+        <figure class="pc-item reveal" tabindex="0"><img src="assets/img/pc-bandeira.jpg" alt="Atleta com a bandeira do Brasil na praia" loading="lazy" width="1440" height="812"><figcaption>Layback Kite Fest 2025</figcaption></figure>
+        <figure class="pc-item reveal reveal-d1" tabindex="0"><img src="assets/img/pc-silhuetas.jpg" alt="Duas silhuetas no alto da duna, alto contraste" loading="lazy" width="1201" height="1600"><figcaption>As vistas sobre as dunas</figcaption></figure>
+        <figure class="pc-item reveal reveal-d2" tabindex="0"><img src="assets/img/pc-mar-textura.jpg" alt="Textura da água do mar em azul profundo" loading="lazy" width="1200" height="1600"><figcaption>Easy blues</figcaption></figure>
+        <figure class="pc-item reveal" tabindex="0"><img src="assets/img/pc-pranchas.jpg" alt="Pranchas de surf enfileiradas" loading="lazy" width="1440" height="1520"><figcaption>Surf — WSL QS</figcaption></figure>
+        <figure class="pc-item reveal reveal-d1" tabindex="0"><img src="assets/img/pc-trilha.jpg" alt="Pessoa olhando a paisagem verde do alto" loading="lazy" width="1440" height="960"><figcaption>Conhecer lugares novos</figcaption></figure>
+        <figure class="pc-item reveal reveal-d2" tabindex="0"><img src="assets/img/pc-surf-bw.jpg" alt="Surfista em preto e branco" loading="lazy" width="1066" height="710"><figcaption>Black and white portraits</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="about" id="about">
+      <div class="about-copy">
+        <p class="about-label reveal">[ SOBRE MIM ]</p>
+        <h2 class="about-title reveal reveal-d1">Imagem não começa no equipamento.<br><em>Começa na inquietação.</em></h2>
+        <p class="about-text reveal reveal-d2">Visual é linguagem. É tensão, silêncio, erro, tentativa. Não estou tentando registrar o mundo — estou tentando <strong>ver diferente</strong>.</p>
+        <p class="about-text reveal reveal-d3">Sou produtor audiovisual e fotógrafo. Meu trabalho vive perto do mar: campeonatos de surf e kitesurf, filmes autorais, viagens, moda e projetos para marcas — da captação à <strong>cor final</strong>, no color grading.</p>
+        <p class="about-text reveal reveal-d4">Sempre fui sonhador, é isso que me mantém vivo. <strong>O futuro é sempre consequência do presente.</strong></p>
+        <a href="#contact" class="about-cta magnetic reveal reveal-d5">[ VAMOS CONVERSAR ]</a>
+      </div>
+      <figure class="about-photo reveal reveal-d2">
+        <img src="assets/img/about.jpg" alt="Mateus Maresia fotografando, em preto e branco" loading="lazy" width="1200" height="1600">
+      </figure>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="services" id="services">
+      <div class="section-header">
+        <h2 class="section-title">Serviços</h2>
+        <span class="section-count">[ 05 ESPECIALIDADES ]</span>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <p class="service-icon">[ 01 ]</p>
+          <h3 class="service-name">Esportes de ação</h3>
+          <p class="service-desc">Surf e kitesurf dentro e fora d'água: campeonatos, atletas e marcas, com captação de alta energia.</p>
+        </div>
+        <div class="service-card reveal reveal-d1">
+          <p class="service-icon">[ 02 ]</p>
+          <h3 class="service-name">Filmes autorais</h3>
+          <p class="service-desc">Narrativas visuais com ritmo, textura e identidade — do conceito à montagem final.</p>
+        </div>
+        <div class="service-card reveal reveal-d2">
+          <p class="service-icon">[ 03 ]</p>
+          <h3 class="service-name">Publicidade &amp; moda</h3>
+          <p class="service-desc">Conteúdo para marcas e campanhas, com direção de imagem pensada para redes e mídia.</p>
+        </div>
+        <div class="service-card reveal reveal-d3">
+          <p class="service-icon">[ 04 ]</p>
+          <h3 class="service-name">Corporativo &amp; eventos</h3>
+          <p class="service-desc">Cobertura de eventos e entregas institucionais para empresas, no Brasil e fora dele.</p>
+        </div>
+        <div class="service-card reveal reveal-d4">
+          <p class="service-icon">[ 05 ]</p>
+          <h3 class="service-name">Foto &amp; color grading</h3>
+          <p class="service-desc">Fotografia still e tratamento de cor cinematográfico que dão unidade ao projeto inteiro.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contact" id="contact">
+      <div class="contact-inner">
+        <p class="contact-label reveal">[ VAMOS TRABALHAR JUNTOS ]</p>
+        <h2 class="contact-title reveal reveal-d1">Pronto<br>para a<br>próxima<br><em>onda?</em></h2>
+        <div class="contact-links">
+          <a class="contact-link reveal reveal-d2" href="https://www.instagram.com/mmaresia/" target="_blank" rel="noopener">
+            <span class="contact-link-label">[ INSTAGRAM ]</span>
+            <span class="contact-link-value">@mmaresia</span>
+            <span class="contact-link-arrow">→</span>
+          </a>
+          <a class="contact-link reveal reveal-d3" href="https://ig.me/m/mmaresia" target="_blank" rel="noopener">
+            <span class="contact-link-label">[ DIRECT ]</span>
+            <span class="contact-link-value">Enviar mensagem</span>
+            <span class="contact-link-arrow">→</span>
+          </a>
+          <!--
+            Para adicionar e-mail ou WhatsApp, descomente e preencha:
+
+          <a class="contact-link" href="mailto:SEU@EMAIL.COM">
+            <span class="contact-link-label">[ EMAIL ]</span>
+            <span class="contact-link-value">SEU@EMAIL.COM</span>
+            <span class="contact-link-arrow">→</span>
+          </a>
+          <a class="contact-link" href="https://wa.me/55DDDNUMERO" target="_blank" rel="noopener">
+            <span class="contact-link-label">[ WHATSAPP ]</span>
+            <span class="contact-link-value">+55 (DDD) NÚMERO</span>
+            <span class="contact-link-arrow">→</span>
+          </a>
+          -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span class="footer-name">MATEUS MARESIA</span>
+    <span class="footer-copy">© <span id="year">2026</span>. Todos os direitos reservados.</span>
+    <span class="footer-loc">[ CEARÁ — BR ]</span>
+  </footer>
+
+  <!-- PLAYER (embed do Instagram) -->
+  <div class="video-modal" id="videoModal" role="dialog" aria-modal="true" aria-label="Player de vídeo">
+    <div class="video-modal-inner">
+      <div class="video-modal-head">
+        <span class="video-modal-title" id="videoModalTitle"></span>
+        <button class="video-modal-close" id="videoModalClose" type="button">[ FECHAR ✕ ]</button>
+      </div>
+      <div class="ig-frame" id="igFrame"></div>
+      <a class="ig-open" id="igOpen" href="https://www.instagram.com/mmaresia/" target="_blank" rel="noopener">[ ABRIR NO INSTAGRAM ↗ ]</a>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+    <button class="lightbox-close" id="lbClose" type="button">[ FECHAR ✕ ]</button>
+    <button class="lightbox-nav prev" id="lbPrev" type="button" aria-label="Foto anterior">‹</button>
+    <img id="lbImg" src="" alt="">
+    <p class="lightbox-cap" id="lbCap"></p>
+    <button class="lightbox-nav next" id="lbNext" type="button" aria-label="Próxima foto">›</button>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
